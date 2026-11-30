@@ -1,3 +1,64 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>갈까말까</title><link rel="stylesheet" href="legal/legal.css"></head>
-<body><main><img src="icons/icon-192.png" alt="" width="72" height="72"><h1>갈까말까</h1><p>고민을 적고, 타로 카드 한 장으로 가볍게 방향을 보는 앱이에요.</p>
-<ul><li><a href="legal/privacy.html">개인정보처리방침</a></li><li><a href="legal/support.html">지원·문의</a></li></ul></main></body></html>
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>갈까말까 - 타로 한 장</title>
+<meta name="description" content="갈까 말까 고민될 땐 카드 한 장. 고민을 적고 금빛 카드를 누르면 결론부터 알려줘요. 하루 첫 카드 무료.">
+<link rel="icon" href="img/icon.png">
+<style>
+:root{--sky:#e5f3ff;--sky50:#f3f9ff;--ink:#14181f;--muted:#687385;--gold:#d2ae5b;--gold7:#9c7629;--line:#d9e6f2;--blue:#2b6cb0}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:linear-gradient(180deg,var(--sky),var(--sky50) 70%);font:16px/1.65 Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;gap:10px;padding:18px 0}header img{width:34px;border-radius:9px}header b{font-size:18px}
+.hero{text-align:center;padding:30px 0 40px}
+.cards{display:flex;justify-content:center;gap:16px;margin:10px 0 30px}
+.cards img{width:150px;border-radius:14px;box-shadow:0 14px 30px rgba(16,16,16,.22);border:2px solid var(--gold)}
+.cards img:first-child{transform:rotate(-6deg)}.cards img:last-child{transform:rotate(6deg)}
+h1{font-size:clamp(30px,6vw,48px);line-height:1.25;margin:0 0 12px;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--gold7)}
+.lead{color:var(--muted);font-size:18px;margin:0 0 26px}
+.cta{display:inline-block;background:var(--gold);color:#1a1405;text-decoration:none;font-weight:700;padding:15px 28px;border-radius:999px;font-size:17px}
+.note{color:var(--muted);font-size:14px;margin-top:10px}
+.qs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:40px 0}
+.qs span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:30px 0 60px}
+.step{background:#fff;border:1px solid var(--line);border-radius:22px;padding:18px;text-align:center}
+.step img{width:100%;border-radius:16px;margin-bottom:10px}.step b{display:block;font-size:17px}.step p{margin:4px 0 0;color:var(--muted);font-size:14px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0 0 50px}
+.path{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px}
+.path .tag{display:inline-block;font-size:13px;font-weight:700;padding:4px 12px;border-radius:999px;background:var(--sky);color:var(--blue)}
+.path.b .tag{background:#fbf3dc;color:var(--gold7)}
+.path h3{margin:10px 0 6px;font-size:20px}.path p{margin:0;color:var(--muted);font-size:14px}
+.split-title{text-align:center;font-size:22px;margin:0 0 16px}
+.fine{font-size:14px;color:var(--muted);text-align:center;margin-bottom:40px}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;font-size:14px;color:var(--muted)}footer a{color:var(--blue)}
+@media(max-width:700px){.split{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.step img{max-width:240px}.cards img{width:110px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><img src="img/icon.png" alt=""><b>갈까말까</b></header>
+<section class="hero">
+  <div class="cards"><img src="img/major_00_fool.webp" alt=""><img src="img/cups_06.webp" alt=""></div>
+  <h1>갈까 말까 고민될 땐,<br><em>카드 한 장.</em></h1>
+  <p class="lead">고민을 적고 금빛 카드를 누르면 결론부터 한 줄로 알려줘요.</p>
+  <a class="cta" href="https://apps.apple.com/app/id6840660698">App Store에서 받기</a>
+  <p class="note">하루 첫 카드 무료 · 로그인 없음 · 광고 없음</p>
+</section>
+<div class="qs"><span>오늘 약속 나갈까?</span><span>먼저 연락해볼까?</span><span>송년회 갈까 말까</span><span>회사 그만두면?</span></div>
+<section class="steps">
+  <div class="step"><img src="img/02-question.png" alt=""><b>고민 적기</b><p>비워두면 '갈까, 말까?'로 뽑혀요</p></div>
+  <div class="step"><img src="img/04-result.png" alt=""><b>결론부터 한 줄</b><p>"가세요" "오늘은 쉬어요"처럼 짧게</p></div>
+  <div class="step"><img src="img/05-feelings.png" alt=""><b>만약, 다른 경우의 수</b><p>안 간다면? 내일은? 한 장씩 더</p></div>
+</section>
+<h2 class="split-title">고른 길과 안 고른 길, 둘 다 미리 보기</h2>
+<section class="split">
+  <div class="path"><span class="tag">간다면</span><h3>오래 못 본 친구와 마주칠 수 있어요</h3><p>예시 · 컵의 6</p></div>
+  <div class="path b"><span class="tag">안 간다면</span><h3>조용한 밤, 미뤄둔 일이 풀려요</h3><p>예시 · 뒤집어 보기</p></div>
+</section>
+<p class="fine">타로 결과는 가벼운 추천이에요. 선택은 언제나 직접 정하세요. 기록은 내 폰에만 저장돼요.</p>
+<footer>© 2026 갈까말까 · <a href="https://junszzzzzzz.github.io/galkamalka-legal/legal/privacy.html">개인정보처리방침</a> · <a href="https://junszzzzzzz.github.io/galkamalka-legal/legal/support.html">고객지원</a></footer>
+</div>
+</body>
+</html>
