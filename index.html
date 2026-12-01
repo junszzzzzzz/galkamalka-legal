@@ -5,60 +5,146 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>갈까말까 - 타로 한 장</title>
 <meta name="description" content="갈까 말까 고민될 땐 카드 한 장. 고민을 적고 금빛 카드를 누르면 결론부터 알려줘요. 하루 첫 카드 무료.">
+<meta property="og:title" content="갈까말까 - 타로 한 장">
+<meta property="og:description" content="갈지 말지 고민될 땐, 카드 한 장. 결론부터 한 줄로.">
+<meta property="og:image" content="https://junszzzzzzz.github.io/galkamalka-legal/img/og.png">
 <link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@700;900&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
 <style>
-:root{--sky:#e5f3ff;--sky50:#f3f9ff;--ink:#14181f;--muted:#687385;--gold:#d2ae5b;--gold7:#9c7629;--line:#d9e6f2;--blue:#2b6cb0}
-*{box-sizing:border-box}body{margin:0;color:var(--ink);background:linear-gradient(180deg,var(--sky),var(--sky50) 70%);font:16px/1.65 Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
-.wrap{max-width:960px;margin:0 auto;padding:0 20px}
-header{display:flex;align-items:center;gap:10px;padding:18px 0}header img{width:34px;border-radius:9px}header b{font-size:18px}
-.hero{text-align:center;padding:30px 0 40px}
-.cards{display:flex;justify-content:center;gap:16px;margin:10px 0 30px}
-.cards img{width:150px;border-radius:14px;box-shadow:0 14px 30px rgba(16,16,16,.22);border:2px solid var(--gold)}
-.cards img:first-child{transform:rotate(-6deg)}.cards img:last-child{transform:rotate(6deg)}
-h1{font-size:clamp(30px,6vw,48px);line-height:1.25;margin:0 0 12px;letter-spacing:-.02em}
-h1 em{font-style:normal;color:var(--gold7)}
-.lead{color:var(--muted);font-size:18px;margin:0 0 26px}
-.cta{display:inline-block;background:var(--gold);color:#1a1405;text-decoration:none;font-weight:700;padding:15px 28px;border-radius:999px;font-size:17px}
-.note{color:var(--muted);font-size:14px;margin-top:10px}
-.qs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:40px 0}
-.qs span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:15px}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:30px 0 60px}
-.step{background:#fff;border:1px solid var(--line);border-radius:22px;padding:18px;text-align:center}
-.step img{width:100%;border-radius:16px;margin-bottom:10px}.step b{display:block;font-size:17px}.step p{margin:4px 0 0;color:var(--muted);font-size:14px}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0 0 50px}
-.path{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px}
-.path .tag{display:inline-block;font-size:13px;font-weight:700;padding:4px 12px;border-radius:999px;background:var(--sky);color:var(--blue)}
-.path.b .tag{background:#fbf3dc;color:var(--gold7)}
-.path h3{margin:10px 0 6px;font-size:20px}.path p{margin:0;color:var(--muted);font-size:14px}
-.split-title{text-align:center;font-size:22px;margin:0 0 16px}
-.fine{font-size:14px;color:var(--muted);text-align:center;margin-bottom:40px}
-footer{border-top:1px solid var(--line);padding:22px 0 40px;font-size:14px;color:var(--muted)}footer a{color:var(--blue)}
-@media(max-width:700px){.split{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.step img{max-width:240px}.cards img{width:110px}}
+:root{--navy:#14181f;--navy2:#1c2130;--cream:#f5f2ea;--paper:#fffaf0;--gold:#d2ae5b;--gold2:#e2c277;--gold7:#8a6a24;--ink:#14181f;--muted:#6b7280}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);background:var(--cream);font:17px/1.65 Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.serif{font-family:"Noto Serif KR",serif}
+.eyebrow{font:600 15px "Cormorant Garamond",Georgia,serif;letter-spacing:.32em;color:var(--gold)}
+/* hero */
+.hero{background:radial-gradient(ellipse at 50% 30%,#2a2f3d 0%,var(--navy) 60%,#0d1016 100%);color:var(--cream);position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#fff 1px,transparent 1.4px),radial-gradient(var(--gold2) 1px,transparent 1.4px);background-size:110px 110px,170px 170px;background-position:0 0,50px 80px;opacity:.16;pointer-events:none}
+header{display:flex;align-items:center;gap:12px;padding:22px 0;position:relative}
+header img{width:40px;border-radius:10px}header b{font:900 22px "Noto Serif KR",serif;color:var(--cream)}
+.hero-in{text-align:center;padding:40px 0 90px;position:relative}
+.pill{display:inline-block;background:var(--gold2);color:#2a1f08;font-weight:800;font-size:15px;letter-spacing:.08em;padding:10px 24px;border-radius:999px}
+h1{word-break:keep-all;font:900 clamp(40px,8vw,88px)/1.12 "Noto Serif KR",serif;letter-spacing:-.03em;margin:28px 0 20px}
+h1 em{font-style:normal;color:var(--gold2)}
+.lead{word-break:keep-all;font-size:clamp(17px,2.2vw,21px);color:#c9ccd3;margin:0 auto 34px;max-width:560px}
+.cta{display:inline-block;background:linear-gradient(135deg,#f7e3a8,var(--gold) 55%,#b28a3a);color:#1a1405;text-decoration:none;font-weight:800;padding:18px 38px;border-radius:999px;font-size:19px;box-shadow:0 10px 40px #d2ae5b55}
+.note{color:#9aa3b2;font-size:14px;margin-top:14px}
+.fan{position:relative;height:330px;margin:56px auto 0;max-width:520px}
+.fan img,.fan .q{position:absolute;top:0;left:50%;width:180px;border-radius:14px;box-shadow:0 30px 60px #000a}
+.fan img:nth-child(1){transform:translateX(-135%) rotate(-12deg);top:30px}
+.fan img:nth-child(2){transform:translateX(35%) rotate(12deg);top:30px}
+.fan .q{transform:translateX(-50%);height:290px;background:linear-gradient(135deg,#f7e3a8,var(--gold) 55%,#b28a3a);display:flex;align-items:center;justify-content:center;font:400 170px Georgia,serif;color:#2a1f08;box-shadow:0 0 90px #e2c27766,0 30px 60px #000a}
+.fan .q:before{content:"";position:absolute;inset:10px;border:2px solid #8a6a2499;border-radius:9px}
+/* sections */
+section{padding:96px 0}
+.h2{text-align:center;margin-bottom:48px}
+.h2 h2{font:900 clamp(30px,5vw,52px)/1.2 "Noto Serif KR",serif;letter-spacing:-.02em;margin:12px 0 10px}
+.h2 p{color:var(--muted);margin:0}
+.qs{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;max-width:760px;margin:0 auto}
+.qs span{background:#fff;border:1px solid #e6dcc4;border-radius:999px;padding:12px 22px;font-size:17px;font-weight:600;box-shadow:0 4px 14px #8a6a2414}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.step{background:#fff;border-radius:26px;padding:26px 20px 24px;box-shadow:0 10px 34px #14181f12;position:relative}
+.step .n{font:600 56px/1 "Cormorant Garamond",Georgia,serif;color:var(--gold7)}
+.step b{display:block;font-size:19px;margin:10px 0 4px}.step p{margin:0;color:var(--muted);font-size:15px}
+.step img{width:100%;border-radius:18px;margin-top:18px;border:1px solid #eee}
+.dark{background:var(--navy);color:var(--cream)}
+.dark .h2 p{color:#9aa3b2}
+.both{display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:760px;margin:0 auto}
+.both figure{margin:0;text-align:center}
+.both img{width:100%;max-width:300px;border-radius:18px;box-shadow:0 30px 60px #000a}
+.both figcaption{margin-top:18px;font:700 22px "Noto Serif KR",serif;color:var(--gold2)}
+.spreads{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.sp{background:var(--paper);border:1px solid #e6dcc4;border-radius:24px;padding:30px;text-align:center}
+.sp .n{font:600 64px/1 "Cormorant Garamond",Georgia,serif;color:var(--gold7)}
+.sp b{display:block;font-size:19px;margin:8px 0 4px}.sp p{margin:0;color:var(--muted);font-size:15px}
+.feat{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.feat div{border:1px solid #d2ae5b55;border-radius:20px;padding:26px 18px;text-align:center;background:#ffffff06}
+.feat b{display:block;font-size:18px;color:var(--cream)}.feat span{font-size:14px;color:#9aa3b2}
+.end{text-align:center}
+.end h2{font:900 clamp(32px,6vw,64px)/1.2 "Noto Serif KR",serif;margin:0 0 30px}
+.end h2 em{font-style:normal;color:var(--gold2)}
+.fine{font-size:14px;color:#8b8f98;margin-top:28px}
+footer{background:#0d1016;color:#8b8f98;font-size:14px;padding:26px 0 40px}footer a{color:var(--gold2)}
+@media(max-width:860px){.steps{grid-template-columns:1fr 1fr}.feat{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){h1{font-size:38px}.lead{font-size:16px}.h2 h2{font-size:28px}.qs span{font-size:15px;padding:10px 16px}section{padding:68px 0}.steps,.spreads{grid-template-columns:1fr}.step img{max-width:260px;display:block;margin:18px auto 0}.both{gap:14px}.fan{height:250px}.fan img,.fan .q{width:130px}.fan .q{height:210px;font-size:120px}}
 </style>
 </head>
 <body>
-<div class="wrap">
-<header><img src="img/icon.png" alt=""><b>갈까말까</b></header>
-<section class="hero">
-  <div class="cards"><img src="img/major_00_fool.webp" alt=""><img src="img/cups_06.webp" alt=""></div>
-  <h1>갈까 말까 고민될 땐,<br><em>카드 한 장.</em></h1>
-  <p class="lead">고민을 적고 금빛 카드를 누르면 결론부터 한 줄로 알려줘요.</p>
-  <a class="cta" href="https://apps.apple.com/app/id6840660698">App Store에서 받기</a>
-  <p class="note">하루 첫 카드 무료 · 로그인 없음 · 광고 없음</p>
-</section>
-<div class="qs"><span>오늘 약속 나갈까?</span><span>먼저 연락해볼까?</span><span>송년회 갈까 말까</span><span>회사 그만두면?</span></div>
-<section class="steps">
-  <div class="step"><img src="img/02-question.png" alt=""><b>고민 적기</b><p>비워두면 '갈까, 말까?'로 뽑혀요</p></div>
-  <div class="step"><img src="img/04-result.png" alt=""><b>결론부터 한 줄</b><p>"가세요" "오늘은 쉬어요"처럼 짧게</p></div>
-  <div class="step"><img src="img/05-feelings.png" alt=""><b>만약, 다른 경우의 수</b><p>안 간다면? 조언은? 한 장씩 더</p></div>
-</section>
-<h2 class="split-title">고른 길과 안 고른 길, 둘 다 미리 보기</h2>
-<section class="split">
-  <div class="path"><span class="tag">간다면</span><h3>오래 못 본 친구와 마주칠 수 있어요</h3><p>예시 · 컵의 6</p></div>
-  <div class="path b"><span class="tag">안 간다면</span><h3>조용한 밤, 미뤄둔 일이 풀려요</h3><p>예시 · 뒤집어 보기</p></div>
-</section>
-<p class="fine">타로 결과는 가벼운 추천이에요. 선택은 언제나 직접 정하세요. 기록은 내 폰에만 저장돼요.</p>
-<footer>© 2026 갈까말까 · <a href="https://junszzzzzzz.github.io/galkamalka-legal/legal/privacy.html">개인정보처리방침</a> · <a href="https://junszzzzzzz.github.io/galkamalka-legal/legal/support.html">고객지원</a></footer>
+<div class="hero">
+ <div class="wrap">
+  <header><img src="img/icon.png" alt=""><b>갈까말까</b></header>
+  <div class="hero-in">
+   <span class="pill">TAROT · 하루 첫 카드 무료</span>
+   <h1>갈지 말지<br><em>고민될 땐, 카드 한 장.</em></h1>
+   <p class="lead">고민을 한 줄 적고 금빛 카드를 누르면, 결론부터 한 줄로 알려줘요.</p>
+   <a class="cta" href="https://apps.apple.com/app/id6840660698">App Store에서 받기</a>
+   <p class="note">로그인 없음 · 기록은 내 폰에만</p>
+   <div class="fan"><img src="img/major_06_lovers.webp" alt=""><img src="img/major_19_sun.webp" alt=""><div class="q">?</div></div>
+  </div>
+ </div>
 </div>
+
+<section>
+ <div class="wrap">
+  <div class="h2"><div class="eyebrow">EVERYDAY QUESTIONS</div><h2>이런 고민, 오늘도 했죠</h2></div>
+  <div class="qs"><span>오늘 약속 나갈까?</span><span>먼저 연락해볼까?</span><span>회사 그만둘까?</span><span>장바구니, 결제할까?</span><span>송년회 갈까 말까</span><span>짜장? 짬뽕?</span><span>그 사람은 날 어떻게 생각할까?</span></div>
+ </div>
+</section>
+
+<section style="padding-top:0">
+ <div class="wrap">
+  <div class="h2"><div class="eyebrow">HOW IT WORKS</div><h2>3초면 끝나요</h2></div>
+  <div class="steps">
+   <div class="step"><div class="n">1</div><b>고민 한 줄</b><p>비워두면 '갈까, 말까?'로 뽑혀요</p><img src="img/02-question.png" alt=""></div>
+   <div class="step"><div class="n">2</div><b>금빛 카드를 톡</b><p>예시 질문만 눌러도 돼요</p><img src="img/01-home.png" alt=""></div>
+   <div class="step"><div class="n">3</div><b>결론부터 한 줄</b><p>길게 읽지 않아도 돼요</p><img src="img/04-result.png" alt=""></div>
+   <div class="step"><div class="n">4</div><b>애매하면 조언 카드</b><p>한 장 더, 마무리는 조언으로</p><img src="img/05-feelings.png" alt=""></div>
+  </div>
+ </div>
+</section>
+
+<section class="dark">
+ <div class="wrap">
+  <div class="h2"><div class="eyebrow">BOTH SIDES</div><h2>가면? <span style="color:var(--gold2)">안 가면?</span></h2><p>둘 다 궁금하면 '뒤집어 보기'로 반대 경우까지</p></div>
+  <div class="both">
+   <figure><img src="img/major_07_chariot.webp" alt=""><figcaption>간다면</figcaption></figure>
+   <figure><img src="img/wands_03.webp" alt=""><figcaption>안 간다면</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="h2"><div class="eyebrow">ONE · TWO · THREE</div><h2>질문에 맞게, 장 수가 달라져요</h2></div>
+  <div class="spreads">
+   <div class="sp"><div class="n">1</div><b>갈까 말까</b><p>한 장으로 결론부터</p></div>
+   <div class="sp"><div class="n">2</div><b>둘 중 하나</b><p>짜장 vs 짬뽕, 두 장 비교</p></div>
+   <div class="sp"><div class="n">3</div><b>마음 · 흐름</b><p>그 사람 마음, 하루 흐름은 세 장</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="dark">
+ <div class="wrap">
+  <div class="h2"><div class="eyebrow">DAILY</div><h2>부담 없이, 매일 한 장</h2></div>
+  <div class="feat">
+   <div><b>하루 첫 카드 무료</b><span>매일 아침 한 장</span></div>
+   <div><b>로그인 없음</b><span>열자마자 바로</span></div>
+   <div><b>타로 달력</b><span>뽑은 카드를 날짜별로</span></div>
+   <div><b>기록은 내 폰에만</b><span>휴대폰 안에만 저장돼요</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="end">
+ <div class="wrap">
+  <h2>갈까 말까 할 땐,<br><em>갈까말까</em></h2>
+  <a class="cta" href="https://apps.apple.com/app/id6840660698">App Store에서 받기</a>
+  <p class="fine">타로 결과는 가벼운 추천이에요. 선택은 언제나 직접 정하세요.</p>
+ </div>
+</section>
+
+<footer><div class="wrap">© 2026 갈까말까 · <a href="https://junszzzzzzz.github.io/galkamalka-legal/legal/privacy.html">개인정보처리방침</a> · <a href="https://junszzzzzzz.github.io/galkamalka-legal/legal/support.html">고객지원</a></div></footer>
 </body>
 </html>
