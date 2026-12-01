@@ -15,7 +15,7 @@
 :root{--navy:#14181f;--navy2:#1c2130;--cream:#f5f2ea;--paper:#fffaf0;--gold:#d2ae5b;--gold2:#e2c277;--gold7:#8a6a24;--ink:#14181f;--muted:#6b7280}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;color:var(--ink);background:var(--cream);font:17px/1.65 Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.m{display:none}.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
 .serif{font-family:"Noto Serif KR",serif}
 .eyebrow{font:600 15px "Cormorant Garamond",Georgia,serif;letter-spacing:.32em;color:var(--gold)}
 /* hero */
@@ -67,7 +67,7 @@ section{padding:96px 0}
 .fine{font-size:14px;color:#8b8f98;margin-top:28px}
 footer{background:#0d1016;color:#8b8f98;font-size:14px;padding:26px 0 40px}footer a{color:var(--gold2)}
 @media(max-width:860px){.steps{grid-template-columns:1fr 1fr}.feat{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){h1{font-size:38px}.lead{font-size:16px}.h2 h2{font-size:28px}.qs span{font-size:15px;padding:10px 16px}section{padding:68px 0}.steps,.spreads{grid-template-columns:1fr}.step img{max-width:260px;display:block;margin:18px auto 0}.both{gap:14px}.fan{height:250px}.fan img,.fan .q{width:130px}.fan .q{height:210px;font-size:120px}}
+@media(max-width:560px){.m{display:inline}h1{font-size:40px}.fan{max-width:300px}.lead{font-size:16px}.h2 h2{font-size:28px}.qs span{font-size:15px;padding:10px 16px}section{padding:68px 0}.steps,.spreads{grid-template-columns:1fr}.step img{max-width:260px;display:block;margin:18px auto 0}.both{gap:14px}.fan{height:250px}.fan img,.fan .q{width:130px}.fan .q{height:210px;font-size:120px}}
 </style>
 </head>
 <body>
@@ -76,7 +76,7 @@ footer{background:#0d1016;color:#8b8f98;font-size:14px;padding:26px 0 40px}foote
   <header><img src="img/icon.png" alt=""><b>갈까말까</b></header>
   <div class="hero-in">
    <span class="pill">TAROT · 하루 첫 카드 무료</span>
-   <h1>갈지 말지<br><em>고민될 땐, 카드 한 장.</em></h1>
+   <h1>갈지 말지<br><em>고민될 땐,<br class="m"> 카드 한 장.</em></h1>
    <p class="lead">고민을 한 줄 적고 금빛 카드를 누르면, 결론부터 한 줄로 알려줘요.</p>
    <a class="cta" href="https://apps.apple.com/app/id6840660698">App Store에서 받기</a>
    <p class="note">로그인 없음 · 기록은 내 폰에만</p>
