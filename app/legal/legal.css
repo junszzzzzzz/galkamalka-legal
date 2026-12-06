@@ -1,0 +1,15 @@
+/* 갈까말까 공개 안내 페이지 (개인정보처리방침·지원). 외부 파일 없음 */
+:root { color-scheme: light; --bg: #e5f3ff; --card: #ffffff; --ink: #14181f; --muted: #687385; --line: #d9e6f2; --gold: #9c7629; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif; }
+.wrap { max-width: 720px; margin: 0 auto; padding: 24px 16px 56px; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 20px; color: var(--ink); text-decoration: none; }
+.brand img { width: 40px; height: 40px; border-radius: 10px; }
+h1 { font-size: 26px; margin: 22px 0 4px; letter-spacing: -0.03em; }
+.meta { color: var(--muted); font-size: 14px; margin: 0 0 20px; }
+section { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 4px 18px 10px; margin: 0 0 12px; }
+h2 { font-size: 17px; margin: 16px 0 6px; }
+ul { padding-left: 20px; margin: 6px 0 12px; }
+a { color: var(--gold); }
+footer { color: var(--muted); font-size: 13px; margin-top: 24px; }
